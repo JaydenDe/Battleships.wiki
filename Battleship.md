@@ -1,9 +1,10 @@
-**Team and Title Details**
-Title: Battleships
+**Team and Title Details**  
+Title: Battleships  
 Team Members:  
-Jayden DeGuara 4901952
-Jackson Main 5838428
+Jayden DeGuara 4901952  
+Jackson Main 5838428  
 Patrick Carty 1726498
+
 
 **Overview of Gameplay**
 Gameplay: 
