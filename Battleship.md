@@ -1,6 +1,6 @@
 **Team and Title Details**
 Title: Battleships
-Team Members: 
+Team Members:  
 Jayden DeGuara 4901952
 Jackson Main 5838428
 Patrick Carty 1726498
