@@ -6,3 +6,10 @@ Jayden DeGuara 4901952
 **Overview of Gameplay**
 Two people can play battleships against each other, each player has a grid in which they place ships. Players take turns at selected positions in the grid to bomb, aiming to hit one of the other players bombs, while unable to see where they have been positioned. If a player lands a bomb on one of the the opponents ship they are able to have another turn, if they miss then it is the opponents turn. A ship is destroyed when every grid section it lies on has been bombed.
 
+**Game Screens and Flow**
+
+**User Interface**
+
+**Gameplay**
+
+**Assets**
