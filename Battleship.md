@@ -30,7 +30,7 @@ Game screens:
 * You win  
 * You lose  
 
-**User Interface**
+**User Interface**  
  The menu will display a list of options, and the player can select to start a new game or resume a saved game.
 On each players screen, one grid will be displayed showing where they have set up each of their ships. It will also display the positions that his opponent has hit.
 
