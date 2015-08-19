@@ -6,25 +6,31 @@ Jackson Main 5838428
 Patrick Carty 1726498
 
 
-**Overview of Gameplay**
-Gameplay: 
+**Overview of Gameplay**  
+Gameplay:  
 Two people can play battleships against each other, each player has a grid in which they place ships. Players take turns at selected positions in the grid to bomb, aiming to hit one of the other players bombs, while unable to see where they have been positioned. If a player lands a bomb on one of the the opponents ship they are able to have another turn, if they miss then it is the opponents turn. A ship is destroyed when every grid section it lies on has been bombed.
-Target platform:
+
+
+Target platform:  
 This game will be developed for PC, in the future it would also be a good match for phones and tablet devices.
-Visual style:
+
+
+Visual style:  
 The visual style will be somewhat cartoonish to appeal to all age groups.
-Audio style:
-**Game Screens and Flow**
-Game screens:
-* Menu
-* Ship placement
-* Bomb placement
-* You win
-* You lose
 
-**User Interface**
 
-**Gameplay**
+Audio style:  
+**Game Screens and Flow**  
+Game screens:  
+* Menu  
+* Ship placement  
+* Bomb placement  
+* You win  
+* You lose  
+
+**User Interface**  
+  
+**Gameplay**  
 Each player begins by choosing where they want all their ships to be on their grid. One of the players is then randomly chosen to go first. That player must then begin choosing which coordinates their opponent might have a ship occupying. That move is determined as either a miss or a hit. The outcome is recorded on both the guessing player's radar and the opposing player's grid. If all of the coordinates of a particular ship are hit then that ship has sunk. Both players take turns guessing the coordinates of their opponents ship. The game is won when one player has sunk all of their opponents ships.
 
-**Assets**
+**Assets**  
