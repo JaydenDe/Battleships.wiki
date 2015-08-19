@@ -31,8 +31,7 @@ Game screens:
 * You lose  
 
 **User Interface**
-
-The menu will display a list of options, and the player can select to start a new game or resume a saved game.
+ The menu will display a list of options, and the player can select to start a new game or resume a saved game.
 On each players screen, one grid will be displayed showing where they have set up each of their ships. It will also display the positions that his opponent has hit.
 
 Another grid will be displayed showing where the player has hit or missed on his opponents grid. On both grids a red spot denotes a hit whilst a white dot denotes a miss.
