@@ -6,8 +6,13 @@ Jackson Main 5838428
 Patrick Carty 1726498
 
 **Overview of Gameplay**
+Gameplay: 
 Two people can play battleships against each other, each player has a grid in which they place ships. Players take turns at selected positions in the grid to bomb, aiming to hit one of the other players bombs, while unable to see where they have been positioned. If a player lands a bomb on one of the the opponents ship they are able to have another turn, if they miss then it is the opponents turn. A ship is destroyed when every grid section it lies on has been bombed.
-
+Target platform:
+This game will be developed for PC, in the future it would also be a good match for phones and tablet devices.
+Visual style:
+The visual style will be somewhat cartoonish to appeal to all age groups.
+Audio style:
 **Game Screens and Flow**
 Game screens:
 * Menu
