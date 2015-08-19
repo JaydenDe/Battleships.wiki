@@ -20,6 +20,8 @@ The visual style will be somewhat cartoonish to appeal to all age groups.
 
 
 Audio style:  
+The audio style will be simple and arcade-like.
+
 **Game Screens and Flow**  
 Game screens:
 * Menu  
