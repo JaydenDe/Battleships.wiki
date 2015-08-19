@@ -21,7 +21,7 @@ The visual style will be somewhat cartoonish to appeal to all age groups.
 
 Audio style:  
 **Game Screens and Flow**  
-Game screens:  
+Game screens:
 * Menu  
 * Ship placement  
 * Bomb placement  
