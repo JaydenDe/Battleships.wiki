@@ -1,3 +1,4 @@
+![image](http://johnlewis.scene7.com/is/image/JohnLewis/233862525?$prod_main$)  
 **Team and Title Details**  
 Title: Battleships  
 Team Members:  
