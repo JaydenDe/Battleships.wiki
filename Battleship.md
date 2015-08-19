@@ -31,6 +31,6 @@ Game screens:
 **User Interface**  
   
 **Gameplay**  
-Each player begins by choosing where they want all their ships to be on their grid. One of the players is then randomly chosen to go first. That player must then begin choosing which coordinates their opponent might have a ship occupying. That move is determined as either a miss or a hit. The outcome is recorded on both the guessing player's radar and the opposing player's grid. If all of the coordinates of a particular ship are hit then that ship has sunk. Both players take turns guessing the coordinates of their opponents ship. The game is won when one player has sunk all of their opponents ships.
+Each player begins by choosing where they want all their ships to be on their grid. One of the players is then randomly chosen to go first. That player must then begin choosing which coordinates their opponent might have a ship occupying. That move is determined as either a miss or a hit. The outcome is recorded on both the guessing player's radar and the opposing player's grid. A hit is identified by a red marking on the ship/radar and a miss is identified by a white marking. A player cannot guess the same location twice. If all of the coordinates of a particular ship are hit then that ship has sunk. Both players take turns guessing the coordinates of their opponents ship. The game is won when one player has sunk all of their opponents ships.
 
 **Assets**  
