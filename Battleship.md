@@ -1,4 +1,3 @@
-![image](http://johnlewis.scene7.com/is/image/JohnLewis/233862525?$prod_main$)  
 **Team and Title Details**  
 Title: Battleships  
 Team Members:  
@@ -21,8 +20,8 @@ The visual style will be somewhat cartoonish to appeal to all age groups.
 
 
 Audio style:  
-The audio style will be simple and arcade-like.
-
+The audio style will be simple and arcade-like.  
+![image](http://johnlewis.scene7.com/is/image/JohnLewis/233862525?$prod_main$)  
 **Game Screens and Flow**  
 Game screens:
 * Menu  
