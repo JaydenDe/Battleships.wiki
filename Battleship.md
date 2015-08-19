@@ -28,7 +28,14 @@ Game screens:
 * You win  
 * You lose  
 
-**User Interface**  
+**User Interface**
+The menu will display a list of options, and the player can select to start a new game or resume a saved game.
+On each players screen, one grid will be displayed showing where they have set up each of their ships. It will also display the positions that his opponent has hit.
+
+Another grid will be displayed showing where the player has hit or missed on his opponents grid. On both grids a red spot denotes a hit whilst a white dot denotes a miss.
+
+At the conclusion of the game a message will pop up with either the message "You win" for the player who has won, or "You lose" for the player who has lost. A victory tune will be played for the winner and a sad tune for the loser.
+  
   
 **Gameplay**  
 Each player begins by choosing where they want all their ships to be on their grid. One of the players is then randomly chosen to go first. That player must then begin choosing which coordinates their opponent might have a ship occupying. That move is determined as either a miss or a hit. The outcome is recorded on both the guessing player's radar and the opposing player's ship. A hit is identified by a red marking on the ship/radar and a miss is identified by a white marking. The outcome of the move will also determine the sound effect that is played (a hit plays an explosion sound effect). A player cannot guess the same location twice. If all of the coordinates of a particular ship are hit then that ship has sunk. Both players take turns guessing the coordinates of their opponents ship. The game is won when one player has sunk all of their opponents ships.
