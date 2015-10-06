@@ -1,4 +1,4 @@
-Some classes are not documented, such as:
+Some classes are not documented, such as:  
 GameLogic
 GameResources
 
