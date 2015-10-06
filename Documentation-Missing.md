@@ -21,8 +21,3 @@ Score in Player
 Column in Ship  
 Direction in Ship  
 IsDestroyed in Ship  
-
-Some public fields are not documented, such as:  
-Fields near the top of UtilityFunctions  
-Constant fields:  
-ANIMATION_CELLS and FRAMES_PER_CELL in UtilityFunctions
